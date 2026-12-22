@@ -1,0 +1,7 @@
+cloudflared
+cloudflared.tgz
+cloudflared.exe
+.env
+.env.*
+*.log
+.DS_Store
